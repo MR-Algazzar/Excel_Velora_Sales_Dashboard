@@ -8,7 +8,7 @@ The dashboard is designed to help users identify the strongest profit contributo
 
 > **Dashboard Preview:**
 >
-> ![Velora Sales Dashboard](Excel_Velora_Sales_Dashboard.png)
+> <img width="1438" height="636" alt="Excel_Velora_Sales_Dashboard" src="https://github.com/user-attachments/assets/897f0519-d68f-45e0-b2f6-9ff1e0d776da" />
 >
 > *The dashboard screenshot features five KPI cards, a monthly profit trend, profit by product and category charts, sales-channel and customer-segment doughnut charts, regional filtering, and two written highlights.*
 
@@ -141,10 +141,4 @@ This project was developed with reference to the following YouTube tutorial:
 
 [Watch the Excel dashboard tutorial](https://www.youtube.com/watch?v=7vGNEj4cNwY)
 
----
 
-## 📁 Repository Files
-
-- `Excel_Velora_Sales_Dashboard.xlsx` – The Excel workbook containing the source data, analysis, and dashboard.
-- `Excel_Velora_Sales_Dashboard.png` – Dashboard preview image used in this README.
-- `README.md` – Project overview, workbook structure, key metrics, dashboard features, and usage instructions.
